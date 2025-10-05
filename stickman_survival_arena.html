@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stickman Survival Arena</title>
+<style>
+body{margin:0;background:#111;color:#fff;font-family:Arial}
+canvas{display:block;background:#222}
+#menu,#gameOver,#hud{position:absolute;left:0;right:0;}
+#menu{top:30px;text-align:center}
+#hud{top:8px;padding:8px}
+button{padding:8px 14px;margin:6px;border-radius:6px;border:none;cursor:pointer}
+#bossAlert{position:absolute;top:45%;left:50%;transform:translate(-50%,-50%);font-size:48px;color:red;display:none}
+.toggle{position:absolute;top:8px;right:8px}
+</style>
+</head>
+<body>
+<div id="menu">
+  <h1>Stickman Survival Arena</h1>
+  <div id="logo">MADIV Games</div>
+  <button id="startBtn">Start Game</button>
+</div>
+<div id="bossAlert">BOSS INCOMING!</div>
+<div id="hud" style="display:none">
+  <span id="score">Score: 0</span>
+  <span id="health">Health: 100</span>
+  <span id="level">Boss Level: 0</span>
+  <label class="toggle"><input type="checkbox" id="soundToggle" checked> Sound</label>
+</div>
+<canvas id="gameCanvas" width="960" height="540"></canvas>
+<div id="gameOver" style="display:none;top:40%;text-align:center">
+  <h2>Game Over</h2>
+  <p id="finalScore">Score: 0</p>
+  <button id="restartBtn">Restart</button>
+</div>
+<script>
+// Full game JS logic should go here (movement, attack, bosses, weather, sound, etc.)
+</script>
+</body>
+</html>
